@@ -78,8 +78,8 @@ node_modules/
 Bak-*/
 
 # Export directory
-export/
-
+outputs/
+output/
 
 
 # Broken / dev symlinks
